@@ -58,25 +58,6 @@ export default async function HomePage() {
                 <span className="upcoming-notify">Notify me ↗</span>
               </div>
             </li>
-            <li className="upcoming-card">
-              <div className="upcoming-image-frame">
-                <Image
-                  src="/assets/upcoming-womens-crop-top.png"
-                  alt="AFTR After Dark — Women's Crop Top"
-                  fill
-                  unoptimized
-                  sizes="(max-width: 768px) 100vw, 50vw"
-                  className="upcoming-image"
-                />
-                <span className="upcoming-badge" aria-label="Coming soon">Coming Soon</span>
-              </div>
-              <div className="upcoming-card-copy">
-                <p className="upcoming-vol">Vol. 001 · After Dark</p>
-                <h3>Women's Crop Top</h3>
-                <p className="upcoming-desc">Cut for the ones who move on their own terms.</p>
-                <span className="upcoming-notify">Notify me ↗</span>
-              </div>
-            </li>
           </ul>
         </section>
 
